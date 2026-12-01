@@ -25,6 +25,8 @@ void PlayerCamera::Update(float deltatime, const Vector3* focusPosition,
             const Vector3 focusMovement =
                 Vector3Subtract(*focusPosition, previousFocusPosition);
             cam.position = Vector3Add(cam.position, focusMovement);
+            //locking the camera to the direction of the focus position to the focused planet
+            cam.target = Vector3Add(cam.target, focusMovement);
         }
 
         followedFocusPosition = focusPosition;

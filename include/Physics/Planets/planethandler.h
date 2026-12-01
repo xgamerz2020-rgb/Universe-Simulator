@@ -3,7 +3,9 @@
 #include <cmath>
 
 inline constexpr double G = 6.6743e-11;
-inline constexpr double METERS_PER_SCENE_UNIT = 6.0e6; //scene is the pxs
+
+/// @brief Scene unit conversion factor for meters.
+inline constexpr double METERS_PER_SCENE_UNIT = 6.0e6; 
 
 /// @brief Calculates acceleration experienced by planet1 because of planet2.
 /// @param planet1 Source planet position in XYZ and mass in W.
