@@ -20,9 +20,7 @@ static constexpr float MAX_SIMULATION_STEP = 1.0f / 60.0f;
 
 /// @brief Initializes the scene, runs the render/update loop, and cleans up resources.
 /// @return Process exit code.
-int main() {
-
-    
+int main() {    
     // Window
     const int screenWidth = 1280;
     const int screenHeight = 720;

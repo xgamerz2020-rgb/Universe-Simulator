@@ -61,9 +61,9 @@ void PlayerCamera::Update(float deltatime, const Vector3* focusPosition,
         inputDir = Vector3Subtract(inputDir, right);
     if (IsKeyDown(KEY_D))
         inputDir = Vector3Add(inputDir, right);
-    if (IsKeyDown(KEY_SPACE))
+    if (IsKeyDown(KEY_SPACE) || IsKeyDown(KEY_E))
         inputDir.y += 1.0f;
-    if (IsKeyDown(KEY_LEFT_CONTROL))
+    if (IsKeyDown(KEY_LEFT_CONTROL) || IsKeyDown(KEY_Q))
         inputDir.y -= 1.0f;
 
     if (Vector3Length(inputDir) > 0.0f)
