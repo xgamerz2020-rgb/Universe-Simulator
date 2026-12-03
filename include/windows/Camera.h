@@ -20,6 +20,7 @@ private:
 
 public:
     float sensitivity = 0.003f;
+    bool directionalMovement = true; // If true, movement is relative to camera direction; if false, movement is relative to world axes.
 
     PlayerCamera();
     void Update(float deltatime, const Vector3* focusPosition, float maxFocusDistance);

@@ -33,6 +33,10 @@ void PlayerCamera::Update(float deltatime, const Vector3* focusPosition,
         previousFocusPosition = *focusPosition;
     }
 
+    if (directionalMovement){
+        UpdateCamera(&cam, CAMERA_FREE);
+        return;
+    }
     // --- 1. Mouse Rotation ---
     Vector2 mouseDelta = GetMouseDelta();
     yaw -= mouseDelta.x * sensitivity;
